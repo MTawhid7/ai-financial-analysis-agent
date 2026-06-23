@@ -20,7 +20,7 @@ dependencies = [
     "pydantic-settings>=2.0,<3.0",
     "tenacity==9.1.2",
     "diskcache==5.6.3",
-    "langsmith==0.8.0",
+    "langsmith==0.8.18",
     "numexpr==2.10.2",
     "python-dotenv==1.1.0",
     "sqlalchemy>=2.0.0",
